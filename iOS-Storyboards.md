@@ -29,5 +29,5 @@
    * **static cells** - appear exactly the way you designed them in the storyboard
 ## Adding Constraints
 * views have no idea how to position themselves on initialization
-* Without constraints, the views will auto layout
-* we can add constraints to constraint position and size
+* Without constraints, the views will **auto layout**
+* we can add constraints to constraint **position** and **size**
