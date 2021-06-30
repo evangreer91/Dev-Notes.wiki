@@ -27,3 +27,7 @@
 * two ways a table view can operate
    * **dynamic prototypes** - allows you to build cells on the storyboard to create multiple copies of them, instantiated through code
    * **static cells** - appear exactly the way you designed them in the storyboard
+## Adding Constraints
+* views have no idea how to position themselves on initialization
+* Without constraints, the views will auto layout
+* we can add constraints to constraint position and size
