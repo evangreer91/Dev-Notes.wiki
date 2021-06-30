@@ -1,0 +1,7 @@
+* allows you to prototype and design multiple controller views within one file
+* storyboards allows you to see an apps scenes and how they're related
+## Storyboard Previews
+* the storyboard is stored in the **main.storyboard** file
+* we can change the scene size for different devices
+* design the layout by dragging controls from the object library
+* **Document outline** shows all items you have inside the open storyboard file as well as any view controller and any of the controls it includes
