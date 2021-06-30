@@ -11,4 +11,8 @@
 * arrows between the tab bar controller and the views controllers represent the **container relationship**
 * the relationship between the tab bar controller and the view controllers is an embed relationship
 ## Specifying the Initial View Controller
-* we can set a scene as the initial view using the attribute inspector
+* we can set a scene as the initial view using the **attribute inspector**
+* the initial view is indicated by a _gray arrow_ that can be dragged between view controllers
+## Creating view relationships
+* We can embed a controller inside another controller using **editor -> embed in**
+* Add an embed relationship by **control-drag** between controllers and choose **relationship seque-view** controllers option
