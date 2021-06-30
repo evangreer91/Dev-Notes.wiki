@@ -23,3 +23,7 @@
 * adding images
    * we can drag images into the assets file
    * using the attributes inspector we can assign these images to the matching name
+## Using Table Cells
+* two ways a table view can operate
+   * **dynamic prototypes** - allows you to build cells on the storyboard to create multiple copies of them, instantiated through code
+   * **static cells** - appear exactly the way you designed them in the storyboard
