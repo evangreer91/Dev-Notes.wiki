@@ -16,3 +16,10 @@
 ## Creating view relationships
 * We can embed a controller inside another controller using **editor -> embed in**
 * Add an embed relationship by **control-drag** between controllers and choose **relationship seque-view** controllers option
+## Giving Tabs an Identity
+* the controller defined the name and the image that should appear on the tab bar
+* we can rename the item in the document outline using the attributes inspector to change the title
+* we can also rename by double clicking the controller in the diagram
+* adding images
+   * we can drag images into the assets file
+   * using the attributes inspector we can assign these images to the matching name
