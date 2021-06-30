@@ -31,3 +31,8 @@
 * views have no idea how to position themselves on initialization
 * Without constraints, the views will **auto layout**
 * we can add constraints to constraint **position** and **size**
+## Connecting Scenes through Seques
+* we can add a bar button item which has multiple system types
+* the bar button will be used to open a new scene with a form to add a new user
+   * we can add a new relationship from the bar button to a new navigation controller (**seque**)
+   * selecting **show** will allow the form to come up as a popup
