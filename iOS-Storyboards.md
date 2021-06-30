@@ -8,3 +8,7 @@
 ## Tab Bar Controller
 * pre-configured with two additional view controllers
 * **container view** controller since it contains one or more other view controller
+* arrows between the tab bar controller and the views controllers represent the **container relationship**
+* the relationship between the tab bar controller and the view controllers is an embed relationship
+## Specifying the Initial View Controller
+* we can set a scene as the initial view using the attribute inspector
