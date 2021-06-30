@@ -5,3 +5,6 @@
 * we can change the scene size for different devices
 * design the layout by dragging controls from the object library
 * **Document outline** shows all items you have inside the open storyboard file as well as any view controller and any of the controls it includes
+## Tab Bar Controller
+* pre-configured with two additional view controllers
+* **container view** controller since it contains one or more other view controller
