@@ -51,4 +51,6 @@
 * the most important thing is how images scale
    * **aspect fit** - scales image to fit the bounds of the image view
    * **aspect fill** - uses the image current size and fills up frame
-   * **scale to fill** - fill up the image frame without regards to aspect ratio  
+   * **scale to fill** - fill up the image frame without regards to aspect ratio
+* we can use **PHPicker** to set up user selected images
+* **PHPicker** is imported from the PhotosUI library  
