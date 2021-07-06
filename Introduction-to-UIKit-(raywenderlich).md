@@ -23,4 +23,7 @@
    * subclass of a UI view - buttons, text entry, etc.
    * root UI view is composed of controls
    * UIButton, UILabel, UITextView, UITextField, UISlider, UISegmentedControl
-   * check out human interface guidelines (Apple) 
+   * check out human interface guidelines (Apple)
+## Auto Layout
+* uses constraints to position controls
+* **stack view** automatically arranges controls vertically and horizontally
