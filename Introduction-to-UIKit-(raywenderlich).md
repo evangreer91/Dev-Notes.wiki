@@ -13,4 +13,9 @@
    * **viewDidAppear** - called right after view appears
    * **viewWillDisappear** - called right before view is removed
    * **viewDidDisappear** - called right after view is removed
-   * **didReceiveMemoryWarning** - when app uses too much memory 
+   * **didReceiveMemoryWarning** - when app uses too much memory
+* App files:
+   * AppDelegate - responds to external events
+   * SceneDelegate - called when screen or window is displayed
+   * assets - catalog where we put all of our images
+   * launchScreen - displayed when app launches 
