@@ -27,3 +27,12 @@
 ## Auto Layout
 * uses constraints to position controls
 * **stack view** automatically arranges controls vertically and horizontally
+## IBActions and IBOutlets
+* connections between controls and view controller
+* editing the storyboard is done in **interface builder**
+* **IBAction**
+    * lets interface builder know that method can respond to events
+    * reference the method inside interface builder
+* **IBOutlet**
+    * gives you access to properties and methods of a control
+    * connects interface builder to view controller code 
