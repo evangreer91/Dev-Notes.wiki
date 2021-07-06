@@ -42,4 +42,13 @@
 * **first responder** is the control that receives all events
 * keyboard acts as the first responder
    * first responder must resign its status to give up control (**resignFirstResponder**)
-   * good place is in the delegate method **textFieldShouldReturn** 
+   * good place is in the delegate method **textFieldShouldReturn**
+* we must connect the view controller as a **delegate** for the text input
+## Images
+* UIImageView
+* we store images in an asset catalog
+* we add the image to a UIImageView
+* the most important thing is how images scale
+   * aspect fit - scales image to fit the bounds of the image view
+   * aspect fill - uses the image current size and fills up frame
+   * scale to fill - fill up the image frame without regards to aspect ratio  
