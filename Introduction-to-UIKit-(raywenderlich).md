@@ -53,4 +53,9 @@
    * **aspect fill** - uses the image current size and fills up frame
    * **scale to fill** - fill up the image frame without regards to aspect ratio
 * we can use **PHPicker** to set up user selected images
-* **PHPicker** is imported from the PhotosUI library  
+* **PHPicker** is imported from the PhotosUI library
+## Alerting the User
+* alerts allow us to inform the user or prompt a response
+* alert controller - takes title of an alert, the message and the alert style
+* alert style - alert or action sheet
+* button style - default, cancel, destructive  
