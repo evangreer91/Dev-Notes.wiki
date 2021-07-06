@@ -35,4 +35,11 @@
     * reference the method inside interface builder
 * **IBOutlet**
     * gives you access to properties and methods of a control
-    * connects interface builder to view controller code 
+    * connects interface builder to view controller code
+## Keyboard Control
+* **responder chain** is the control that receives all events
+* if a responder declines to respond, the event is passed to the next eligible control
+* **first responder** is the control that receives all events
+* keyboard acts as the first responder
+   * first responder must resign its status to give up control (**resignFirstResponder**)
+   * good place is in the delegate method **textFieldShouldReturn** 
