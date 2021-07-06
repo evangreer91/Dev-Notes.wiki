@@ -18,4 +18,9 @@
    * AppDelegate - responds to external events
    * SceneDelegate - called when screen or window is displayed
    * assets - catalog where we put all of our images
-   * launchScreen - displayed when app launches 
+   * launchScreen - displayed when app launches
+* Controls
+   * subclass of a UI view - buttons, text entry, etc.
+   * root UI view is composed of controls
+   * UIButton, UILabel, UITextView, UITextField, UISlider, UISegmentedControl
+   * check out human interface guidelines (Apple) 
