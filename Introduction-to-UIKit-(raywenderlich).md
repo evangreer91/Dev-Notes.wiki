@@ -1,0 +1,16 @@
+## Introduction
+* UIKit - framework that allows you to built iOS apps from scratch
+* public release in 2008
+* SwiftUI was released in 2019
+* vast majority of apps are built in UIKit
+## View Controllers
+* storyboard is the primary way of building an app visually in UIKit
+* **view controllers** represent the screens for the application
+* UIKit apps follow MVC architecture (model-view-controller)
+* **lifecycle methods:**
+   * **viewDidLoad** - called when view is created
+   * **viewWillAppear** - called right before view appears
+   * **viewDidAppear** - called right after view appears
+   * **viewWillDisappear** - called right before view is removed
+   * **viewDidDisappear** - called right after view is removed
+   * **didReceiveMemoryWarning** - when app uses too much memory 
