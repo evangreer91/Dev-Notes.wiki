@@ -58,4 +58,8 @@
 * alerts allow us to inform the user or prompt a response
 * **alert controller** - takes title of an alert, the message and the alert style
 * **alert style** - alert or action sheet
-* button style - default, cancel, destructive  
+* button style - default, cancel, destructive
+## Creating a New Screen
+* create a new view controller in storyboard and in code
+* we need to configure the view controller in the storyboard to reference code in the **identity inspector**
+* common mistake is to add to code and not configure the storyboard  
