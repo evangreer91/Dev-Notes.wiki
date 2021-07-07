@@ -64,4 +64,11 @@
    * view controller is a view controller object on the storyboard
    * view controller is a **cocoa touch class** in code
 * we need to configure the view controller in the storyboard to reference code in the **identity inspector**
-* common mistake is to add to code and not configure the storyboard  
+* common mistake is to add to code and not configure the storyboard
+* use IBActions and IBOutlets to have the code interact with the view
+## Navigation Controller
+* **present** can be used to modally present a view controller
+* we use a navigation controller to collect view controllers
+   * navigation controller come with navigation bar
+   * view controllers are organized in a **stack**
+   * view controllers are connected by **segues**  
