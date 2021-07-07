@@ -56,6 +56,6 @@
 * **PHPicker** is imported from the PhotosUI library
 ## Alerting the User
 * alerts allow us to inform the user or prompt a response
-* alert controller - takes title of an alert, the message and the alert style
-* alert style - alert or action sheet
+* **alert controller** - takes title of an alert, the message and the alert style
+* **alert style** - alert or action sheet
 * button style - default, cancel, destructive  
