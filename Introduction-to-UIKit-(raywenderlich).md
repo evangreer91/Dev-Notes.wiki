@@ -61,5 +61,7 @@
 * button style - default, cancel, destructive
 ## Creating a New Screen
 * create a new view controller in storyboard and in code
+   * view controller is a view controller object on the storyboard
+   * view controller is a **cocoa touch class** in code
 * we need to configure the view controller in the storyboard to reference code in the **identity inspector**
 * common mistake is to add to code and not configure the storyboard  
