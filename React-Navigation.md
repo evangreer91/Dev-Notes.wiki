@@ -67,5 +67,6 @@
    }
    ```
 * `NavigationContainer` contains the navigation state
+* only required configuration is `name` and `component`
 
 
