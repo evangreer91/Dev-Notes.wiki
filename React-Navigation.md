@@ -66,5 +66,6 @@
       </NavigationContainer>
    }
    ```
+* `NavigationContainer` contains the navigation state
 
 
