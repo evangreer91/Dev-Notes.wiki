@@ -34,3 +34,37 @@
       )    
    }
    ```
+# Installing the native stack navigator
+* provides way for app to transition between screens and manage navigation history
+* conceptually works similar to how browser handles navigation state
+
+   `yarn add @react-navigation/native-stack`
+
+* `creatNativeStackNavigator` is a function that returns an object containing: `Screen` and `Navigator`. `Navigator` contains `Screen` elements to define the configuration for routes.
+
+   ```
+   import * as React from 'react';
+   import { View, Text } from 'react-native';
+   import { NavigationContainer } from '@react-navigation/native';
+   import { createNativeStackNavigator } from '@react-navigation/native-stack';
+
+   function HomeScreen() {
+      return (
+         <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+            <Text>Home Screen</Text>
+         </View>
+      )
+   }
+
+   const Stack = createNativeStackNavigator();
+
+   function App() {
+      <NavigationContainer>
+         <Stack.Navigator>
+            <Stack.Screen name="Home" component={HomeScreen} />
+         </Stack.Navigator>
+      </NavigationContainer>
+   }
+   ```
+
+
