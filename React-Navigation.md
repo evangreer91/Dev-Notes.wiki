@@ -1,10 +1,11 @@
 * React Navigation
 
 # Installation
+* install package as follows:
 
    `yarn add @react-navigation/native`
 
-* install and configure dependencies used by most navigators
+* install and configure dependencies used by most navigators:
 
    `yarn add react-native-screens react-native-safe-area-context`
 
