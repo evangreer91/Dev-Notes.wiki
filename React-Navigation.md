@@ -17,3 +17,6 @@
          super.onCreate(null);
       }
       ```
+   * add import statement to the top of this file:
+
+      `import android.os.Bundle;`
