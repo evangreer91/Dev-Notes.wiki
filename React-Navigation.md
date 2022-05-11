@@ -2,7 +2,7 @@
 
 # Installation
 
-`yarn add @react-navigation/native`
+   `yarn add @react-navigation/native`
 
 * install and configure dependencies used by most navigators
 
