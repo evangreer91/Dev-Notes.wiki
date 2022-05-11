@@ -75,4 +75,14 @@
       options={{ title: 'Overview' }}
    />
    ```
+* to specify the same options for all screens, pass `screenOptions` prop to navigator
+* to pass additional props to a screen
+   * use React context to wrap the navigator with a context provider to pass data to the screens
+   * Use a render callback for the screen instead of specifying a component prop
+
+      ```
+      <Stack.Screen name="Home">
+         {props => <HomeScreen {...props} extraData={someData} />}
+      </Stack.Screen>
+      ```
 
