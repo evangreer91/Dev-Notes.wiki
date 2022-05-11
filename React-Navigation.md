@@ -1,5 +1,3 @@
-* React Navigation
-
 # Installation
 * install package as follows:
 
@@ -68,5 +66,13 @@
    ```
 * `NavigationContainer` contains the navigation state
 * only required configuration is `name` and `component`
+* each screen can specify some options such as the title to render in the header
 
+   ```
+   <Stack.Screen 
+      name="Home"
+      component={HomeScreen}
+      options={{ title: 'Overview' }}
+   />
+   ```
 
