@@ -9,3 +9,11 @@
    options={({ route }) => ({ title: route.params.name })}
 />
 ```
+* options for the active screen can be updated using `navigation.setOptions`
+
+```
+<Button
+  title="Update the title"
+  onPress={() => navigation.setOptions({ title: 'Updated!' })}
+/>
+```
