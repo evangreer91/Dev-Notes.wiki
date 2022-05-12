@@ -28,3 +28,6 @@ function HomeScreen({ navigation }) {
   onPress={() => navigation.push('Details')}
 />
 ```
+
+* `navigation.goBack` allows you to programmatically go to the previous screen
+* `navigation.popToTop` allows you to go back to the first screen in the stack
