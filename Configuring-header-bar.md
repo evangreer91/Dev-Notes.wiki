@@ -17,3 +17,5 @@
   onPress={() => navigation.setOptions({ title: 'Updated!' })}
 />
 ```
+* header styles can be customized using `headerStyle`, `headerTintColor`, and `headerTitleStyle`
+* if options are shared across screens, we can set the styling in the `screenOptions` prop of the `Stack.Navigator`
