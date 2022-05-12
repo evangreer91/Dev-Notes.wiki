@@ -20,3 +20,11 @@ function HomeScreen({ navigation }) {
   );
 }
 ```
+* We can add repeated route to the navigation history using `navigation.push`
+
+```
+<Button
+  title="Go to Details... again"
+  onPress={() => navigation.push('Details')}
+/>
+```
