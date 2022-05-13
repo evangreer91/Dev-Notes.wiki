@@ -3,3 +3,4 @@
 * [Passing Parameters to Routes](https://github.com/evangreer91/Dev-Notes/wiki/Passing-Parameters-to-Routes)
 * [Configuring Header Bar](https://github.com/evangreer91/Dev-Notes/wiki/Configuring-header-bar)
 * [Header Buttons](https://github.com/evangreer91/Dev-Notes/wiki/Header-Buttons)
+* [Nesting Navigators](https://github.com/evangreer91/Dev-Notes/wiki/Nesting-navigators)
