@@ -7,4 +7,6 @@
   * make sure you log out or lock your computer unattended
   * change password regularly
   * do not reuse same password for several accounts
-  * use multi-factor authentication 
+  * use multi-factor authentication
+  * don't share passwords with coworkers
+ 
