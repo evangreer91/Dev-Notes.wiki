@@ -20,3 +20,4 @@
    * all electronic records must be securely purged in accordance with a retention and destruction schedule
 * Privacy incidents are often the result of people making simple mistakes
 * Data should always be made anonymous when possible to safeguard the subject
+* Be sure to notify legal if you discover or suspect that we have a data breach
