@@ -1,2 +1,2 @@
-* What is Data Privacy?
+* [What is Data Privacy?](https://github.com/evangreer91/Dev-Notes/wiki/What-is-Data-Privacy%3F)
 * Protecting Data
