@@ -16,3 +16,7 @@
          * everyone has the right to know why their data is being collected and how it will be used
          * customers have the right to hold accountable any company that is in possession of their PII
       * Destroy data when it's no longer required
+* Security audits need to be completed on a regular basis
+   * all electronic records must be securely purged in accordance with a retention and destruction schedule
+* Privacy incidents are often the result of people making simple mistakes
+* Data should always be made anonymous when possible to safeguard the subject
