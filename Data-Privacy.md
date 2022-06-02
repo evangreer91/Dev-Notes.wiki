@@ -2,3 +2,4 @@
 * [Protecting Data](https://github.com/evangreer91/Dev-Notes/wiki/Protecting-Data)
 * [General Data Protection Regulation (GDPR)](https://github.com/evangreer91/Dev-Notes/wiki/General-Data-Protection-Regulation-(GDPR))
 * [GDPR in Action](https://github.com/evangreer91/Dev-Notes/wiki/GDPR-in-Action)
+* [International Data Transfers](https://github.com/evangreer91/Dev-Notes/wiki/International-Data-Transfers)
