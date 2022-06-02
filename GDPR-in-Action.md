@@ -7,4 +7,8 @@
    * transfer of data outside of the EU and EEA can only occur where certain, very specific arrangements are in place ensuring data protection
    * countries outside the EU/EEA are referred to as "third countries"
 * Rights of Data Subjects
-   *  
+   * Breach Notification
+   * Right of Access
+   * Right to be Forgotten
+   * Data Portability
+   * Right to Object
