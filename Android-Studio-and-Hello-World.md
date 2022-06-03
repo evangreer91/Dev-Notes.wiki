@@ -22,4 +22,14 @@
    * **build.gradle (Project: Hello_World)**
       * project-level file for changing app-level configurations
       * each module has a build.gradle file of its own which allows you to configure build settings for each specific module
- 
+ * App and res folders
+   * all code and resources for the app are located within app and res folders
+   * **java folder**
+      * com.example.helloworld - contains all files for the app package
+      * com.example.helloworld (androidTest) and com.example.helloworld (test) - used for testing purposes
+   * **res folder**
+      * holds resources such as layouts, strings and images
+      * activity typically has an associated layout as an XML file
+   * **manifest folder**
+      * contains files that provide essential information about your app to the Android system
+      * AndroidManifest.xml describes all of the components of your Android app
