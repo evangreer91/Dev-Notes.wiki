@@ -33,3 +33,8 @@
    * **manifest folder**
       * contains files that provide essential information about your app to the Android system
       * AndroidManifest.xml describes all of the components of your Android app
+* Using a virtual device
+   * you can create a virtual device using the device manager
+   * define the hardware characteristics of a device
+   * with virtual devices, you can test apps on different device configurations with different API levels
+   * when testing on a virtual device, it is good practice to start it up once at the beginning of your session
