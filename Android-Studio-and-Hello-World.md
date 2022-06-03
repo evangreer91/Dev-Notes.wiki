@@ -41,7 +41,7 @@
 * Change app Gradle configuration
    * when you make changes to the build configuration files, Android Studio requires you to sync the project files
    * it imports build configuration changes and runs some checks to make sure configuration won't create build errors
-* Log statements
+* **Log statements**
    * Log statements can be displayed in the Logcat pane
    * Logcat can be set to verbose, debug, error, info and warn
    * The following is a log statement:
