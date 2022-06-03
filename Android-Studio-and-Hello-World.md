@@ -10,6 +10,7 @@
       * dependencyResolutionManagement block configures the repositories and dependencies used by all modules in your project
       * when your dependency is something other than a local library or file tree, Gradle looks for the files in whichever online repositories are specified in this file
       
+
       ```
       dependencyResolutionManagement {
          repositories {
