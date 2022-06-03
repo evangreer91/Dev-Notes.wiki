@@ -19,4 +19,7 @@
          }
       }
       ```
+   * **build.gradle (Project: Hello_World)**
+      * project-level file for changing app-level configurations
+      * each module has a build.gradle file of its own which allows you to configure build settings for each specific module
  
