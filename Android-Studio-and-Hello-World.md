@@ -38,3 +38,18 @@
    * define the hardware characteristics of a device
    * with virtual devices, you can test apps on different device configurations with different API levels
    * when testing on a virtual device, it is good practice to start it up once at the beginning of your session
+* Change app Gradle configuration
+   * when you make changes to the build configuration files, Android Studio requires you to sync the project files
+   * it imports build configuration changes and runs some checks to make sure configuration won't create build errors
+* Log statements
+   * Log statements can be displayed in the Logcat pane
+   * Logcat can be set to verbose, debug, error, info and warn
+   * The following is a log statement:
+  
+      ```
+      Log.d("MainActivity", "Hello World");
+      ```
+   * Log - class for sending log messages
+   * d - sets log to debug setting
+   * "MainActivity" - tag used to filter messages, commonly the name of the activity
+   * "Hello World" - actual log message
