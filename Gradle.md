@@ -9,4 +9,11 @@
 * an APK is the format used to distribute and install Android applications
 * two types of Gradle files:
    * build.gradle (Project) - project wide build settings
+      * **Repository** - remote server where external code is downloaded from
+      * **dependencies** - external code, such as libraries, that a project depends on
+         * gradle is a generic build tool that requires packages to know how to build android 
+         projects
+      
    * build.gradle (Module:app) - specific for each module
+
+
