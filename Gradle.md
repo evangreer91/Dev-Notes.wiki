@@ -15,5 +15,14 @@
          projects
       
    * build.gradle (Module:app) - specific for each module
+      * compileSdkVersion - version app is compiled against
+      * minSdkVersion - minimum supported version
+      * targetSdkVersion
+         * does not actually affect anything about how the app is compiled
+         * implies what versions you have tested on
+      * applicationId - unique identifier that Android and Google Play both use to identify your app
+         * applicationId will match the package of our app
+      * dependencies - all the dependencies that are needed for our app 
+
 
 
