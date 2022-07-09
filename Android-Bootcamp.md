@@ -1,1 +1,2 @@
 * [Main App Anatomy](https://github.com/evangreer91/Dev-Notes/wiki/Main-App-Anatomy)
+* [Activity and Layout](https://github.com/evangreer91/Dev-Notes/wiki/Activity-and-Layout)
