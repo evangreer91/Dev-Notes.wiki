@@ -1,4 +1,4 @@
 * [Main App Anatomy](https://github.com/evangreer91/Dev-Notes/wiki/Main-App-Anatomy)
 * [Activity and Layout](https://github.com/evangreer91/Dev-Notes/wiki/Activity-and-Layout)
 * [Gradle](https://github.com/evangreer91/Dev-Notes/wiki/Gradle)
-* [Layouts](https://github.com/evangreer91/Dev-Notes/wiki/Layouts--)
+* [Layouts](https://github.com/evangreer91/Dev-Notes/wiki/Layouts)
