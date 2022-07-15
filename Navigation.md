@@ -1,3 +1,3 @@
 * [Fragments](https://github.com/evangreer91/Dev-Notes/wiki/Fragments)
 * [Priniciples of Navigation](https://github.com/evangreer91/Dev-Notes/wiki/Priniciples-of-Navigation)
-* Conditional Navigation
+* [Conditional Navigation](https://github.com/evangreer91/Dev-Notes/wiki/Conditional-Navigation)
