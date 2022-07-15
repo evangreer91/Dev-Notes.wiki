@@ -1,4 +1,4 @@
 * [Fragments](https://github.com/evangreer91/Dev-Notes/wiki/Fragments)
 * [Principles of Navigation](https://github.com/evangreer91/Dev-Notes/wiki/Priniciples-of-Navigation)
 * [Conditional Navigation](https://github.com/evangreer91/Dev-Notes/wiki/Conditional-Navigation)
-* Back Stack Manipulation
+* [Back Stack Manipulation](https://github.com/evangreer91/Dev-Notes/wiki/Back-Stack-Manipulation)
