@@ -3,3 +3,4 @@
 * [Gradle](https://github.com/evangreer91/Dev-Notes/wiki/Gradle)
 * [Layouts](https://github.com/evangreer91/Dev-Notes/wiki/Layouts)
 * [Navigation](https://github.com/evangreer91/Dev-Notes/wiki/Navigation)
+* Lifecycle
