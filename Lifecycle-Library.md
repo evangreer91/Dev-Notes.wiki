@@ -35,4 +35,16 @@
       }
       ```
 
-   * 
+   * annotate methods appropriately
+
+      ```
+      @OnLifecycleEvent(Lifecycle.Event.ON_START)
+      fun startTimer() {
+         ...
+      }
+
+      @OnLifecycleEvent(Lifecycle.Event.ON_STOP)
+      fun stopTimer() {
+         ...
+      }
+      ```
