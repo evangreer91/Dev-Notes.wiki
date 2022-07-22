@@ -56,3 +56,4 @@
 
    * onRestoreInstanceState is called after onStart, it is usefil if you need to restore something after onStart is called
    * we want to keep the bundle small. generally far less than 100 kb.
+* configuration change - a major change a device undergoes that causes the activity to be rebuilt
