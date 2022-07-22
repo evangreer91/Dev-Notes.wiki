@@ -27,4 +27,32 @@
    * we need to manually add data to the bundle yourself 
 
 * onSaveInstanceState is a callback where you can save data you might need in case app is destroyed
-   * it is called after activity is stopped 
+   * it is called after activity is stopped
+   * override onSaveInstanceState and save the data in the state bundle
+   
+      ```
+      const val KEY_REVENUE = "key_revenue"
+      const val KEY_DESERTS_SOLD = "deserts_sold"
+      const val KEY_TIMER_SECONDS = "timer_seconds"
+
+      override fun onSaveInstanceState(outState: Bundle) {
+         super.onSaveInstanceState(outState)
+         //store value in bundle
+         outState.putInt(KEY_REVENUE, revenue)
+         outState.putInt(KEY_DESERTS_SOLD, dessertsSold)
+         outState.putInt(KEY_TIMER_SECONDS, dessertTimer.secondsCount)
+      }
+      ```
+   *  retrieve and use the data in onCreate if you are restarting the activity
+
+      ```
+      if(savedInstanceState != null) {
+         revenue = savedInstanceState.getInt(KEY_REVENUE)
+         dessertsSold = savedInstanceState.getInt(KEY_DESERTS_SOLD)
+         dessertTimer.secondsCount = savedInstanceState.getInt(KEY_TIMER_SECONDS)
+         showCurrentDessert()
+      }
+      ```
+
+   * onRestoreInstanceState is called after onStart, it is usefil if you need to restore something after onStart is called
+   * we want to keep the bundle small. generally far less than 100 kb.
