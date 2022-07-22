@@ -20,7 +20,11 @@
       ```
       adb shell am kill <package name>
       ```
+* when system shuts down app, it does effectively save data for you
+   * android tries its best to reset app to state that it had before
+   * Android OS takes the state of some of your views and saves them to a bundle whenever you navigate away from the activity
+   * data that is saved is text in your edit text or back stack of your activity
+   * we need to manually add data to the bundle yourself 
 
-* Android OS takes the state of some of your views and saves them to a bundle whenever you navigate away from the activity
-
-* we need to manually add data to the bundle yourself  
+* onSaveInstanceState is a callback where you can save data you might need in case app is destroyed
+   * it is called after activity is stopped 
