@@ -9,7 +9,17 @@
 
 * ADB - android debug bridge - allows you to send instructions to emulators and devices
    * adb needs to be added to your path
+
+      ```
+      export PATH=<Path to platform-tools>:$PATH
+      ```
+
    * you can use adb to stop app's process as if it was being destroyed by the OS
+   * run the following command
+
+      ```
+      adb shell am kill <package name>
+      ```
 
 * Android OS takes the state of some of your views and saves them to a bundle whenever you navigate away from the activity
 
