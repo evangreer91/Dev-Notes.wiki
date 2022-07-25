@@ -8,11 +8,41 @@
    * specific class that is part of the life cycles library
 * connect fragment instance to the ViewModel class. Then, on configuration change, UI data is not lost.
 * implementation:
-   * add dependency
-      * add to build.gradle.file
+   * add dependency to build.gradle.file
+
+      ```
+      implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
+      ```
+   * subclass ViewModel
+      * make a new file for view model
+      * make a class that extends ViewModel
+      * view models get destroyed when the fragment associated with it is destroyed
+      * we can override a lifecycle method, **onCleared**
 
          ```
-         implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
+         class GameViewModel : ViewModel() {
+            init {
+               Log.i("GameViewModel", "GameViewModel created!")
+            }
+            
+            override fun onCleared() {
+               super.onCleared()
+               Log.i("GameViewModel", "GameViewModel destroyed!")
+            }
+         }
          ```
-   * subclass ViewModel
+      
    * associate UI controller and ViewModel
+      * import view model
+      
+         ```
+         private lateinit var viewModel: GameViewModel
+         ```
+
+      * you never want to construct view models in the fragment
+      * rather, you request the view model from a class called **viewModelProvider**
+      * we create the view model once and reference the view model on every configuration change
+
+        ```
+        viewModel = ViewModelProvider(this).get(GameViewModel::class.java
+        ```
