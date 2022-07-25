@@ -51,3 +51,6 @@
    * UI controller only displays and gets user/OS events
    * UI controller does NOT make decisions
    * ViewModel should never contain references to fragments, activities or views
+
+* binding stays in UI controller since it references all of the views
+* navigation needs access to a nav controller. Nav controller is found by passing in a viewer fragment. Thus, it should remain in the UI controller
