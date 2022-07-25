@@ -3,3 +3,4 @@
 * [Benefits of Good Architecture](https://github.com/evangreer91/Dev-Notes/wiki/Benefits-of-Good-Architecture)
 * [Live Data](https://github.com/evangreer91/Dev-Notes/wiki/Live-Data)
 * [Encapsulation](https://github.com/evangreer91/Dev-Notes/wiki/Encapsulation)
+* Events
