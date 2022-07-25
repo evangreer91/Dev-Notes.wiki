@@ -44,5 +44,5 @@
       * we create the view model once and reference the view model on every configuration change
 
         ```
-        viewModel = ViewModelProvider(this).get(GameViewModel::class.java
+        viewModel = ViewModelProvider(this).get(GameViewModel::class.java)
         ```
