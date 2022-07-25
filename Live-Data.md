@@ -43,4 +43,12 @@
          ```
          action.setScore(viewModel.score.value ?: 0)
          ``` 
-    * then, we can set the value of score. The UI updates will then be triggered.
+   * then, we can set the value of score. The UI updates will then be triggered.
+
+* **Lifecycle awareness**:
+   * Aware of UI controller lifecycle state
+   * uses this information to interact intelligently with your fragments and activities
+   * UI controller off-screen, no updates
+   * UI controller back on-screen, get current data
+   * new UI controller observes and gets current data
+   * If UI controller gets destroyed, it will clean up the connection automatically
