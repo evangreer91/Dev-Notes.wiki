@@ -4,4 +4,5 @@
 * [Live Data](https://github.com/evangreer91/Dev-Notes/wiki/Live-Data)
 * [Encapsulation](https://github.com/evangreer91/Dev-Notes/wiki/Encapsulation)
 * [Events](https://github.com/evangreer91/Dev-Notes/wiki/Events)
-* View Model Factory
+* [View Model Factory](https://github.com/evangreer91/Dev-Notes/wiki/View-Model-Factory)
+* Data Binding
