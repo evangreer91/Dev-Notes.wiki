@@ -33,4 +33,19 @@
          />
          ```
        * data binding expression is used to call a method
+
+* Data Binding - Live Data
+   * observers in the fragment connect the data and the views in the layout
+   * We can set the life cycle owner of the binding to the fragment. We can now use LiveData to automatically update data binding layouts.
+      
+      ```
+      binding.setLifeCycleOwner(this)
+      ```
+   * in game fragment XML, we can set the text of Word text view
+
+      ```
+      android:text="@{gameViewModel.word}"
+      ```
+   * we are actually setting the text to the LiveData object. This will display the current value of word LiveData.
+   * we can then remove the observer code
    
