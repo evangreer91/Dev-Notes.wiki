@@ -5,3 +5,4 @@
 * [Navigation](https://github.com/evangreer91/Dev-Notes/wiki/Navigation)
 * [Lifecycle](https://github.com/evangreer91/Dev-Notes/wiki/Lifecycle)
 * [App Architecture](https://github.com/evangreer91/Dev-Notes/wiki/App-Architecture)
+* Data Binding
