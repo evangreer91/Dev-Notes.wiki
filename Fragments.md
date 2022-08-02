@@ -13,3 +13,24 @@
       * controlled by a class called the **fragment manager**
       * fragment transaction can optionally be added to the fragment back stack
    
+* implementation
+   * get binding from inflating the layout in onCreateView
+
+      ```
+      val binding: FragmentTitleBinding = DataBindingUtil.inflate(
+         inflater, R.layout.fragment_title, container, false
+      )
+      return binding.root
+      ```
+   * add fragment to activity layout
+
+      ```
+      <fragment
+         android:id="@+id/titleFragment"
+         android:name="com.example.android.navigation.TitleFragment"
+         android:layout_width="match_parent"
+         android:layout_height="match_parent"
+      />
+      ```
+
+   
