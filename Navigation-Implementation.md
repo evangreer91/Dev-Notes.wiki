@@ -9,7 +9,7 @@
       ```
       <fragment 
          android:id="@+id/myNavHostFragment"
-         android:name="com.example.android.navigation.navHostFragment"
+         android:name="androidx.navigation.fragment.NavHostFragment"
          android:layout_width="match_parent"
          android:layout_height="match_parent"
          app:defaultNavHost="true"
