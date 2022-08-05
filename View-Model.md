@@ -33,7 +33,7 @@
          ```
       
    * associate UI controller and ViewModel
-      * import view model
+      * create a field for the view model
       
          ```
          private lateinit var viewModel: GameViewModel
