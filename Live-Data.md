@@ -1,8 +1,9 @@
-* observable data holder class that is also lifecycle aware
-* wraps around subdata
-* LiveData class is observable
-   * subject is the LiveData object, observers are the UI controllers
-   * state change occurs when data wrapped by LiveData object changes
+* What is LiveData?
+   * observable data holder class that is also lifecycle aware
+   * wraps around subdata
+   * LiveData class is observable
+      * subject is the LiveData object, observers are the UI controllers
+      * state change occurs when data wrapped by LiveData object changes
 * implementation:
    * we convert to a liveData wrapped value
    
