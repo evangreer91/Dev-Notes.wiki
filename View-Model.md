@@ -46,6 +46,7 @@
         ```
         viewModel = ViewModelProvider(this).get(GameViewModel::class.java)
         ```
+
 * General Rules of Thumb (ViewModel vs. UI Controller):
    * ViewModel holds data for UI
    * UI controller only displays and gets user/OS events
