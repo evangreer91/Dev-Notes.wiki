@@ -6,3 +6,4 @@
 * [Lifecycle](https://github.com/evangreer91/Dev-Notes/wiki/Lifecycle)
 * [App Architecture](https://github.com/evangreer91/Dev-Notes/wiki/App-Architecture)
 * [Data Binding](https://github.com/evangreer91/Dev-Notes/wiki/Data-Binding)
+* [Data Persistence](https://github.com/evangreer91/Dev-Notes/wiki/Data-Persistence)
