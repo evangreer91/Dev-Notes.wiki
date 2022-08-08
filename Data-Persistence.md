@@ -1,2 +1,4 @@
 * [Room Database](https://github.com/evangreer91/Dev-Notes/wiki/Room-Database)
 * [SQL](https://github.com/evangreer91/Dev-Notes/wiki/SQL)
+* [Data Access Object (DAO)](https://github.com/evangreer91/Dev-Notes/wiki/Data-Access-Object-(DAO))
+* Room Database
