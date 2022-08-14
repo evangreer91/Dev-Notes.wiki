@@ -1,2 +1,3 @@
 * [RecyclerView - Introduction](https://github.com/evangreer91/Dev-Notes/wiki/RecyclerView-Introduction)
-* Adapter Pattern
+* [Adapter Pattern](https://github.com/evangreer91/Dev-Notes/wiki/Adapter-Pattern)
+* Implementing RecyclerView
