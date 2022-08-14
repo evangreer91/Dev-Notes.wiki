@@ -41,3 +41,39 @@
       holder.textView.text = item.sleepQuality.toString()
    }
    ```
+* we need to tell RecyclerView how to create a new view holder
+* RecyclerView does everything in terms of view holders
+* onCreateViewHolder creates view holders
+
+   ```
+   override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): TextViewHolder {}
+   ```
+* parent is the view group into which view holder is bound
+* view type is used when there are multiple different views in the same RecyclerView
+* we can create a view within the view group passed in
+
+   ```
+   val layoutInflater = LayoutInflater.from(parent.context)
+   val view = layoutInflater.inflate(R.layout.text_from_view, parent, false) as TextView
+   return TextItemViewHolder(view)
+   ```
+* to tell the recycler view when the data its displaying has changed
+
+   ```
+   set(value) {
+      field = value
+      notifyDataSetChanged()
+   }
+   ```
+
+* we need to tell fragment about adapter
+* we can create an adapter instance and bind it
+* we can add an observer for sleep nights
+
+   ```
+   sleepTrackerViewModel.nights.observe(viewLifecycleOwner, Observer {
+      it?.let{
+         adapter.data = it
+      }
+   })
+   ```
