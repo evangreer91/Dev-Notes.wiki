@@ -4,3 +4,4 @@
 * [Recycling View Holders](https://github.com/evangreer91/Dev-Notes/wiki/Recycling-View-Holders)
 * [Implementing View Holders](https://github.com/evangreer91/Dev-Notes/wiki/Implementing-View-Holders)
 * [Improving Data Refresh](https://github.com/evangreer91/Dev-Notes/wiki/Improving-Data-Refresh)
+* Adding Data Binding
