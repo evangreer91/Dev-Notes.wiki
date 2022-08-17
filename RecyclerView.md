@@ -5,5 +5,5 @@
 * [Implementing View Holders](https://github.com/evangreer91/Dev-Notes/wiki/Implementing-View-Holders)
 * [Improving Data Refresh](https://github.com/evangreer91/Dev-Notes/wiki/Improving-Data-Refresh)
 * [Add Data Binding](https://github.com/evangreer91/Dev-Notes/wiki/Add-Data-Binding)
-* Binding Adapters
+* [Binding Adapters](https://github.com/evangreer91/Dev-Notes/wiki/Binding-Adapters)
 * fsd
