@@ -35,5 +35,28 @@
          ...
       }
       ```
+   * we need to tell data binding about our click listener
+   * edit holder.bind to pass the click listener through to the view holder
 
+      ```
+      overide fun onBindViewHolder(holder: ViewHolder, position: Int) {
+         holder.bind(getItem(position)!!, clickListener)
+      }
+      ```
+   * in view holder, pass the click listener to the binding object
+  
+      ```
+      fun bind(item: SleepNight, clickListener: SleepNightListener) {
+         binding.sleep = item
+         binding.clickListener = clickListener
+         binding.excutePendingBindings()
+      }
+      ```
+   * in the fragment, we need to provide the sleep night listener call back for onClick
+
+      ```
+      val adapter = SleepNightAdapter(SleepNightListener { nightId ->
+         Toast.makeText(context, "${nightId}", Toast.LENGTH_LONG).show()
+      })
+      ```
       
