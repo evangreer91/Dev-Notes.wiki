@@ -22,7 +22,7 @@
       * call build to create the RetroFit object 
 
       ```
-      private val retrofit = RetroFit.Builder()
+      private val retrofit = Retrofit.Builder()
            .addConverterFactory(ScalarsConverterFactory.create())
            .baseUrl(BASE_URL)
            .build()
