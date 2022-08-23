@@ -8,4 +8,4 @@
 * [Data Binding](https://github.com/evangreer91/Dev-Notes/wiki/Data-Binding)
 * [Data Persistence](https://github.com/evangreer91/Dev-Notes/wiki/Data-Persistence)
 * [RecyclerView](https://github.com/evangreer91/Dev-Notes/wiki/RecyclerView)
-* REST
+* [REST](https://github.com/evangreer91/Dev-Notes/wiki/REST)
