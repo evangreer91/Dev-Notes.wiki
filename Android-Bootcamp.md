@@ -10,3 +10,4 @@
 * [RecyclerView](https://github.com/evangreer91/Dev-Notes/wiki/RecyclerView)
 * [REST](https://github.com/evangreer91/Dev-Notes/wiki/REST)
 * [Offline Events](https://github.com/evangreer91/Dev-Notes/wiki/Offline-Events)
+* Styling
