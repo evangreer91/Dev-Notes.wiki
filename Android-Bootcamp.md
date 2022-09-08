@@ -12,3 +12,4 @@
 * [Offline Events](https://github.com/evangreer91/Dev-Notes/wiki/Offline-Events)
 * [Styling](https://github.com/evangreer91/Dev-Notes/wiki/Styling)
 * Notifications
+* Custom Views
