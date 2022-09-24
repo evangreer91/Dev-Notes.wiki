@@ -18,3 +18,12 @@
          }
       }
       ```
+* test vs. androidTest
+   * test
+      * local tests
+      * run on the JVM and dont require emulator or device
+   * androidTest
+      * instrumented tests
+      * real or emulated devices
+   * **fidelity** - how "real world" the test is
+
