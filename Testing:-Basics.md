@@ -66,4 +66,13 @@
           * Behind the scenes, robolectic library or device will be used to run the tests
    * Robolectric library creates a simulated Android environment for local tests
    * test runner is a JUnit component that runs tests
+* Live Data Testing
+   * InstantTaskExecutorRule
+      * JUnit rule that allows you to define some code that runs before and after each test runs
+      * runs all architecture components related background jobs in the same thread
+      * ensures that the test results happen synchronously and in a repeatable order
+   * observe LiveData
+      * in the test, we don't have a lifecycle owner with which to observe the live data
+      * **observeForever** method - ensures that your live data is constantly observed without needing a lifecycle owner
+      * to avoid writing a lot of boilerplate code, you can add the LiveDataTestUtil class
    
