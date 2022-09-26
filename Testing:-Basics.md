@@ -60,7 +60,10 @@
    * construct a new view model without the view model provider or associated fragment or activity
    * constructor may be an Android view model that requires an application context
    * AndroidX test libraries
-      * add AndroidX test dependencies
-      * add Robolectric dependency
-      * use AndroidX test
-      * add AndroidJUnit4 test runner
+      * collection of libraries for testing
+      * provides Android components for tests
+      * used in both local and instrumented tests
+          * Behind the scenes, robolectic library or device will be used to run the tests
+   * Robolectric library creates a simulated Android environment for local tests
+   * test runner is a JUnit component that runs tests
+   
