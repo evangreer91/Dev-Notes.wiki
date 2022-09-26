@@ -26,4 +26,8 @@
       * instrumented tests
       * real or emulated devices
    * **fidelity** - how "real world" the test is
+* Test Driven Development
+   * write tests for what the code was supposed to do
+   * run tests first to failure then code the solution
+   * protects from the same bugs happening twice
 
