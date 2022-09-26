@@ -30,4 +30,9 @@
    * write tests for what the code was supposed to do
    * run tests first to failure then code the solution
    * protects from the same bugs happening twice
-
+* Strategies for Readable Tests
+   * Naming
+      * subjectUnderTest_actionOrInput_resultState
+   * Given/When/Then test structure
+   * assertion framework
+      * Hamcrest or Truth
