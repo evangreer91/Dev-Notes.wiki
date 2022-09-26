@@ -55,3 +55,12 @@
       * write end-to-end tests
       * architecture for new features
       * refactor when you have tests
+* View Model testing
+   * pure view model unit tests are run locally
+   * construct a new view model without the view model provider or associated fragment or activity
+   * constructor may be an Android view model that requires an application context
+   * AndroidX test libraries
+      * add AndroidX test dependencies
+      * add Robolectric dependency
+      * use AndroidX test
+      * add AndroidJUnit4 test runner
