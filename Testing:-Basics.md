@@ -36,3 +36,22 @@
    * Given/When/Then test structure
    * assertion framework
       * Hamcrest or Truth
+* Test Scope
+   * unit tests ~ 70%
+      * single function or class
+      * helps pinpoint failure
+      * low fidelity
+   * integration tests ~ 20%
+      * several classes or a single feature
+      * ensure classes work together
+      * can be local or instrumented
+   * end-to-end tests ~ 10%
+      * large portions of the app
+      * high fidelity
+      * simulates real usage, almost always instrumented
+   * ability to test is inherently tied to app architecture
+   * strategies
+      * test what is easy to test
+      * write end-to-end tests
+      * architecture for new features
+      * refactor when you have tests
