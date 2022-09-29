@@ -13,3 +13,7 @@
    * provide data sources to the class without hard coding them
    * constructor injection vs. setter injection
    * dependency injection libraries such as Dagger 2
+* Fake repository
+   * to unit test the view model, we need to fake the repository
+   * we need to create a common interface between the fake and real repository
+      * the interface contains all the public methods
