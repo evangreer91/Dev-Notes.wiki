@@ -9,3 +9,7 @@
 * test double
    * version of a class specific for testing
    * fakes - working implementation, unsuitable for production, in-memory hash map
+* dependency injection
+   * provide data sources to the class without hard coding them
+   * constructor injection vs. setter injection
+   * dependency injection libraries such as Dagger 2
