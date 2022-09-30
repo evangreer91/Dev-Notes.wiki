@@ -37,8 +37,23 @@
             .check(matches(isChecked()))
          ```
 
-    * Note: we want to uniquely identify the view being tested
-    * there are full range of these components
-    * espresso tests can be tripped up by animations, so animations should be disabled
-* Mockito
-* Testing Navigation
+   * Note: we want to uniquely identify the view being tested
+   * there are full range of these components
+   * espresso tests can be tripped up by animations, so animations should be disabled
+* Mock and Mockito
+   * test double that tracks which of its methods were called
+   * mocks are implementation dependent and should not test state change
+   * mocks are great when there is not a clear state change or testing the state change is tricky
+   * testing navigation
+      * we want to test that the correct navigation happens or at least will happen
+      * check that the correct navigation method is called with the correct arguments
+      * end state change is outside of the scope of the fragment we are testing
+      * API that we are testing is unlikely to change
+   * Mockito is a library for making test doubles such as mocks, spies, and stubs
+
+      ```
+      val navController = mock(NavController::class.java)
+      verify(navController).navigate(
+         TasksFragmentDirections.actionTasksFragmentToTaskDetailFragment("id1")
+      )
+      ``` 
