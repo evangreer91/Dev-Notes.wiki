@@ -38,5 +38,6 @@
       ```
 
     * Note: we want to uniquely identify the view being tested
+    * there are full range of these components
 * Mockito
 * Testing Navigation
