@@ -31,11 +31,11 @@
       * ViewAction
       * ViewAssertion
 
-      ```
-      onView(withId(R.id.task_detail_complete_checkbox))
-         .perform(click())
-         .check(matches(isChecked()))
-      ```
+         ```
+         onView(withId(R.id.task_detail_complete_checkbox))
+            .perform(click())
+            .check(matches(isChecked()))
+         ```
 
     * Note: we want to uniquely identify the view being tested
     * there are full range of these components
