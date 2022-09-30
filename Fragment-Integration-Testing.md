@@ -15,7 +15,28 @@
       * Implementing the service locator:
          * we want to make sure that we only make one instance of the repository class
          * use the service locator in the application class to ensure this
+
+* Summary
+   * FragmentScenario creates the TaskDetailFragment
+   * the TaskDetailFragment contains a TaskDetailViewModel
+   * the TaskDetailFragment gets the repository from the service locator
+   * In testing, the repository is swapped out for a fake repository
    
 * Espresso
+   * library used to write Android UI test
+   * Espresso can interact with views and check their state
+   * Espresso statements:
+      * static method
+      * ViewMatcher
+      * ViewAction
+      * ViewAssertion
+
+      ```
+      onView(withId(R.id.task_detail_complete_checkbox))
+         .perform(click())
+         .check(matches(isChecked()))
+      ```
+
+    * Note: we want to uniquely identify the view being tested
 * Mockito
 * Testing Navigation
