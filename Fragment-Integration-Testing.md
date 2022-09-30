@@ -49,7 +49,7 @@
       * check that the correct navigation method is called with the correct arguments
       * end state change is outside of the scope of the fragment we are testing
       * API that we are testing is unlikely to change
-   * Mockito is a library for making test doubles such as mocks, spies, and stubs
+   * **Mockito** is a library for making test doubles such as mocks, spies, and stubs
 
       ```
       val navController = mock(NavController::class.java)
