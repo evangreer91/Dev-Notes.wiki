@@ -17,3 +17,5 @@
    * to unit test the view model, we need to fake the repository
    * we need to create a common interface between the fake and real repository
       * the interface contains all the public methods
+   * injection:
+      * we need to change the constructor of the view model using a view model factory
