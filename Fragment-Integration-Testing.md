@@ -39,5 +39,6 @@
 
     * Note: we want to uniquely identify the view being tested
     * there are full range of these components
+    * espresso tests can be tripped up by animations, so animations should be disabled
 * Mockito
 * Testing Navigation
