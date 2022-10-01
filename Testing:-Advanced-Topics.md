@@ -31,3 +31,7 @@
       * we want to avoid hard coding the dispatcher
       * we can instead use dependency injection
    * Dispatchers.Unconfined executes tasks immediately, the test coroutine dispatcher is preferred
+* Coroutine timing
+   * test coroutine dispatcher is executing deterministically and immediately
+   * pauseDispatcher pauses the execution of the coroutine scope
+   * resumeDispatcher resumes the execution of the coroutine scope
