@@ -22,3 +22,6 @@
       * scope is automatically cancelled when the view model is cleared
       * uses the Dispatcher.Main coroutine dispatcher
    * tests need use a test coroutine dispatcher
+* MainCoroutineRule
+   * classes where you define generic testing code that can execute before, after or during a test
+   * we can remove the boilerplate @before and @after code
