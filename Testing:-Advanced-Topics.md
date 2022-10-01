@@ -29,3 +29,4 @@
       * a different dispatcher could run after the test ends
       * we want to avoid hard coding the dispatcher
       * we can instead use dependency injection
+   * Dispatchers.Unconfined executes tasks immediately, the test coroutine dispatcher is preferred
