@@ -25,6 +25,7 @@
 * MainCoroutineRule
    * classes where you define generic testing code that can execute before, after or during a test
    * we can remove the boilerplate @before and @after code
+   * we can use the single test dispatcher for runBlockingTest, mainCoroutineDispatcher.runBlockingTest
    * switching dispatchers
       * a different dispatcher could run after the test ends
       * we want to avoid hard coding the dispatcher
