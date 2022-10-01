@@ -1,0 +1,24 @@
+* Asynchronous code
+   * task timing is not dependent of each other
+   * tends to be non-deterministic
+   * synchronization mechanism
+      * tests are run on a test thread
+      * if test is dependent on operations running asynchronously, the test will fail if test executes before
+      * synchronization mechanism are ways that we can tell the test execution to wait until the asynchronous work finishes
+* Coroutine testing
+   * runBlockingTest 
+      * ensure that the test thread blocks until all the coroutines it starts are finished
+      * runs code in the coroutines immediately and the order in which they were called
+   * TestCoroutineDispatcher
+      * run any suspend functions
+      * run code immediately and allows control over timing
+   * part of kotlinx-coroutines-test library
+   * runBlocking
+      * blocks a thread and waits for coroutines to finish
+      * used outside of tests, closer simulation to real code, preferable for fakes
+* ViewModelScope
+   * coroutine scope controls lifetime of a coroutine
+   * viewModelScope provides a special coroutine scope associated with each view model and configured specifically for view models
+      * scope is automatically cancelled when the view model is cleared
+      * uses the Dispatcher.Main coroutine dispatcher
+   * tests need use a test coroutine dispatcher
