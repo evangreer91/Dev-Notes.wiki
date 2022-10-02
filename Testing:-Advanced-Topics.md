@@ -35,3 +35,9 @@
    * test coroutine dispatcher is executing deterministically and immediately
    * pauseDispatcher pauses the execution of the coroutine scope
    * resumeDispatcher resumes the execution of the coroutine scope
+* Error testing
+   * important to test when something goes wrong such as an error or some sort of edge case
+   * general strategy is to get the test double to return an error
+      * create an error flag
+      * if flag is true, fake should return an error
+      * write error test, setting flag
