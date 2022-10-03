@@ -10,5 +10,13 @@
       * if application is working, espresso will wait until idle
       * CountingIdlingResource
           * makes sure that espresso waits during long running tasks involving the network and database
+          * singleton class that tells espresso that tasks are still running
+          * allows you to increment and decrement a counter
+             * if counter is greater than zero, app is running
+             * if counter is less than or equal to zero, app is idle
+          * wrapEspressoIdlingResource is used to do this logic for you and remove unnecessary boilerplate
+          * Note: it is strange that testing code is in our application code, but this is how espresso currently works 
       * DataBindingIdlingResource
           * makes espresso stay in sync with data binding
+          * espresso does not automatically work with data binding
+          * data binding uses a different mechanism, the choreographer class, which synchronizes its view updates
