@@ -41,3 +41,9 @@
       * create an error flag
       * if flag is true, fake should return an error
       * write error test, setting flag
+* Testing Room
+   * DAO unit tests
+      * instrumented tests - we want to test SQLite on device
+      * we need to create an instance of the database
+          * inMemoryDatabaseBuilder - completely deleted once the process is killed for testing
+      * be sure to close the database using database.close()
