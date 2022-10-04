@@ -25,4 +25,12 @@
       * check the result code to see what the result of the login was
           * log that the user is successfully logged in
           * handle the error if login is unsuccessful
-   * We can see the new user on the firebase console under users 
+   * We can see the new user on the firebase console under users
+* Updating UI to match authentication state
+   * `FirebaseUserLiveData` 
+      * class observes the current Firebase user
+      * `FirebaseAuth.AuthStateListenerCallback` is utilized to populate this live data with the current user
+   * LoginViewModel
+      * stores authentication state as an enum value
+      * enum values should update every time user live data emits updates
+   * MainFragment observes authenticationState and update UI accordingly  
