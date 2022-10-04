@@ -30,7 +30,7 @@
    * `FirebaseUserLiveData` 
       * class observes the current Firebase user
       * `FirebaseAuth.AuthStateListenerCallback` is utilized to populate this live data with the current user
-   * LoginViewModel
+   * `LoginViewModel`
       * stores authentication state as an enum value
       * enum values should update every time user live data emits updates
    * MainFragment observes authenticationState and update UI accordingly  
