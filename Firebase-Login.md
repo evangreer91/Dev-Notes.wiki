@@ -10,3 +10,9 @@
       ```
       implementation 'com.firebaseui:firebase-ui-auth:5.0.0'
       ```
+* Setting up Authentication methods
+   * there are many different ways to allow users to login
+   * we do not want to provide too many options
+   * we will set up Google sign-in and email/password combination
+   * these will be configured in the firebase console under authentication
+ 
