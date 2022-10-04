@@ -1,1 +1,7 @@
-* hkh
+* allowing users to create an identity in their app
+* we will be using Firebase Authentication library and FirebaseUI
+* Setting up Firebase
+   * In firebase console, create a project
+   * add the Android package name => located in build.gradle for project
+   * add SHA-1 debug signing certificate (required for Google sign-in)
+   * download `google-services.json` file and place in the app directory
