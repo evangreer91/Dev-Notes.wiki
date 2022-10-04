@@ -14,4 +14,4 @@
 * Notifications
 * Custom Views
 * [Testing](https://github.com/evangreer91/Dev-Notes/wiki/Testing)
-* Firebase Login
+* [Firebase Login](https://github.com/evangreer91/Dev-Notes/wiki/Firebase-Login)
