@@ -15,4 +15,14 @@
    * we do not want to provide too many options
    * we will set up Google sign-in and email/password combination
    * these will be configured in the firebase console under authentication
- 
+* Setting up login flow
+   * call launchSignInFlow method by the on click listener
+      * create a providers array
+      * call startActivityForResult method to launch the sign-in flow
+         * we listen for the result of the sign process with a defined sign in request cod
+   * In OnActivityResult, we can filter for when the user is signed in successfully
+      * get the response from the resulting intent
+      * check the result code to see what the result of the login was
+          * log that the user is successfully logged in
+          * handle the error if login is unsuccessful
+   * We can see the new user on the firebase console under users 
