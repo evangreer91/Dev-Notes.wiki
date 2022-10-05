@@ -34,3 +34,7 @@
       * stores authentication state as an enum value
       * enum values should update every time user live data emits updates
    * MainFragment observes `authenticationState` and update UI accordingly  
+* Handling navigation to setting screen
+   * settings screen should not be accessible unless logged in
+   * if user is not logged in, the user should be prompted to log in
+       * the user should then be directed to the setting screen 
