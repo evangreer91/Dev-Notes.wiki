@@ -5,4 +5,4 @@ Welcome to the Dev-Notes wiki!
 * [Data Privacy](https://github.com/evangreer91/Dev-Notes/wiki/Data-Privacy)
 * [Kotlin Bootcamp](https://github.com/evangreer91/Dev-Notes/wiki/Kotlin-Bootcamp)
 * [Android Development Bootcamp](https://github.com/evangreer91/Dev-Notes/wiki/Android-Bootcamp)
-* Mobile Learning Series
+* [Mobile Learning Series](https://github.com/evangreer91/Dev-Notes/wiki/Mobile-Learning-Series)
